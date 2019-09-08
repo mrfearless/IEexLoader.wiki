@@ -58,7 +58,7 @@ The IE game continues as normal, calling the [DllMain](https://docs.microsoft.co
 
 * [Initialization](#Initialization)
 * [Game module information](#Game-module-information)
-* [The IEexLuaInit function](#The-IEexLuaInit-function])
+* [The IEexLuaInit function](#The-IEexLuaInit-function)
 * [The Lua IEex_Init function](#The-Lua-IEex_Init-function)
 
 ## Initialization
